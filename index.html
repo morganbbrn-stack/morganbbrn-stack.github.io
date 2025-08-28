@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Mi Portafolio</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="agrupar">
+    <header id="cabecera">
+      <h1>Morgan · Diseñador Gráfico</h1>
+    </header>
+
+    <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="acerca.html">Acerca de mí</a></li>
+        <li><a href="servicios.html">Mis servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="banner">
+  <div class="slider">
+    <img src="Imagenes/bannee 1.jpg" alt="Banner 1">
+    <img src="Imagenes/banner 2.jpg" alt="Banner 2">
+    <img src="Imagenes/banner 3.jpg" alt="Banner 3">
+     <img src="Imagenes/banner 4.jpg" alt="Banner 4">
+     <img src="Imagenes/bannee 1.jpg" alt="Banner ">
+  </div>
+</div>
+
+    <section>
+      <h2 style="text-align: center;">Bienvenido a mi portafolio</h2>
+      <p>Este sitio web es una ventana a mi trabajo como diseñador gráfico. Aquí podrás conocer mis habilidades, mis enfoques creativos y las distintas formas en las que puedo ayudarte a construir una identidad visual sólida, original y significativa.</p>
+      <img src="Imagenes/Postal 1.jpg" alt="Ilustración personal" class="imagen-portada">
+      <p>
+        En este espacio encontrarás información sobre mí, mis servicios profesionales, y una galería con algunos de mis proyectos más representativos. Si buscas diseño auténtico, sensible y estratégico, estás en el lugar correcto.
+      </p>
+      <br><br>
+      <p>
+        Gracias por visitar este sitio. Si algo resuena contigo, no dudes en contactarme.
+      </p>
+    </section>
+
+    <footer id="pie">
+      Derechos Reservados &copy; 2020-2025
+      <br>
+      <div formsappId="689cfae1d60e7efddc5f1483"></div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function() {
+      document.querySelector('#menu ul').classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
